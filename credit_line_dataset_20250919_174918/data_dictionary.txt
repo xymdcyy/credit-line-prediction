@@ -1,0 +1,20 @@
+=== 数据字典 ===
+
+字段名 | 描述 | 数据类型 | 备注
+--- | --- | --- | --
+channel_type | 渠道类型 | 分类变量 | 客户所属销售渠道（传统、O2O、全国连锁、区域连锁）
+product_line | 产品线 | 分类变量 | 客户主要经营产品线（智屏、空调、白家电、门锁）
+last_month_sales | 上月销售额 | 整数 | 客户上个月销售额（元）
+sales_growth_3m | 销售增长率（3个月） | 浮点数 | 最近3个月的销售额增长率（-20%到50%）
+new_client_flag | 新客户标志 | 整数 | 1表示新客户（合作不足3个月），0表示老客户
+is_main_promotion | 是否主要促销产品 | 整数 | 1表示是主要促销产品，0表示不是
+credit_rating | 信用评级 | 分类变量 | 客户信用评级（AAA到D）
+overdue_flag | 逾期标志 | 整数 | 1表示有逾期记录，0表示无逾期记录
+overdue_days | 逾期天数 | 整数 | 逾期的天数（0表示无逾期）
+overdue_amount_ratio | 逾期金额比例 | 浮点数 | 逾期金额占总金额的比例
+repayment_rate | 还款率 | 浮点数 | 成功还款的比例（越高越好）
+reconciliation_status | 对账状态 | 字符串 | 正常、未对账、部分对账、异常
+credit_line | 授信额度 | 整数 | 预测目标变量（元）
+credit_line_category | 授信额度类别 | 字符串 | 无授信、小额、中额、大额、超大额
+client_id | 客户ID | 字符串 | 唯一标识符
+application_date | 申请日期 | 日期 | 授信申请提交日期

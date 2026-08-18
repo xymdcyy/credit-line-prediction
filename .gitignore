@@ -1,0 +1,7 @@
+*.xlsx
+*.csv
+*.arff
+*.pkl
+*.model
+__pycache__/
+*.pyc

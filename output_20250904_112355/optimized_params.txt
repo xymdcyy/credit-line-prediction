@@ -1,0 +1,12 @@
+随机森林 最佳参数:
+{'model__n_estimators': 300, 'model__min_samples_split': 2, 'model__min_samples_leaf': 2, 'model__max_features': 'sqrt', 'model__max_depth': None}
+
+AdaBoost 最佳参数:
+{'model__n_estimators': 100, 'model__learning_rate': 0.01}
+
+XGBoost 最佳参数:
+OrderedDict([('model__colsample_bytree', 0.6774555990918183), ('model__gamma', 0.1), ('model__learning_rate', 0.023497440561310944), ('model__max_depth', 5), ('model__n_estimators', 238), ('model__reg_alpha', 0.1), ('model__reg_lambda', 0.8), ('model__subsample', 0.7211254824058054)])
+
+神经网络 最佳参数:
+{'model__learning_rate_init': 0.1, 'model__hidden_layer_sizes': (128,), 'model__alpha': 0.0001, 'model__activation': 'relu'}
+

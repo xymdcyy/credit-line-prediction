@@ -96,7 +96,7 @@ def predict_credit(input_excel, output_file='predictions.xlsx'):
     :param output_file: 预测结果输出路径
     """
     # 加载预训练模型 - 更新为你的新模型路径
-    model_path = Path('D:/代码/results_20250919_171320/best_credit_line_model.pkl')
+    model_path = Path('/Users/yimingxu/Dev/results_20250919_171320/best_credit_line_model.pkl')
     
     # 读取Excel数据
     try:
